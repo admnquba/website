@@ -65,17 +65,17 @@ header .btn{min-height:42px;padding:8px 14px;white-space:nowrap}
 </header>
 
 <style>
-#home{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--bg);color:var(--ink);min-height:min(78vh,720px)}
-#home .txt{padding:clamp(36px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
-#home h1{color:var(--head);font-size:clamp(36px,4.6vw,58px)}
-#home .tag{font-size:19px;color:var(--mute);max-width:34ch}
+#home{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);background:var(--bg);color:var(--ink);min-height:min(60vh,560px)}
+#home .txt{padding:clamp(28px,4vw,56px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+#home h1{color:var(--head);font-size:clamp(32px,3.5vw,46px)}
+#home .tag{font-size:18px;margin-bottom:.6em;color:var(--mute);max-width:34ch}
 #home .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
-#home .pic{position:relative;background:url(img/proposed-campus.jpg) center/cover}
+#home .pic{position:relative;background:url(img/boys-hero.jpg) 50% center/cover}
 #home .pic::before{content:"";position:absolute;inset:0;background:linear-gradient(to right,var(--bg) 0%,color-mix(in srgb,var(--bg) 60%,transparent) 14%,transparent 38%);pointer-events:none}
 #home .pic span{position:absolute;left:16px;bottom:16px;z-index:1;color:#fff;background:rgba(30,26,22,.75);padding:6px 12px;border-radius:4px;font-size:14px}
 .facts{background:var(--wall);color:#2a2418;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-inline:max(5vw,16px)}
 .facts div{padding:22px 12px 22px 0}.facts b{display:block;font:700 32px/1 "Fira Sans Extra Condensed",sans-serif}.facts span{font-size:15px;color:#4d4433}
-@media(max-width:820px){#home{grid-template-columns:1fr}#home .pic{min-height:300px}#home .pic::before{background:linear-gradient(to bottom,var(--bg) 0%,transparent 30%)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){#home{grid-template-columns:1fr}#home .pic{aspect-ratio:1280/686;min-height:0}#home .pic::before{background:linear-gradient(to bottom,var(--bg) 0%,transparent 18%)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section id="home">
  <div class="txt">
@@ -83,7 +83,7 @@ header .btn{min-height:42px;padding:8px 14px;white-space:nowrap}
   <p class="tag">A balanced education from Nursery to Class 8, joining strong academics with discipline, confidence and good character.</p>
   <div class="row"><a class="btn red" href="#admissions">Admissions 2026–27</a><a class="btn line" href="tel:+918431121838">Call +91 84311 21838</a></div>
  </div>
- <div class="pic" role="img" aria-label="Aerial architect's drawing of the planned KEMS campus, with school blocks around a green courtyard, a sports track and playing courts"><span>Our proposed campus (architect's drawing)</span></div>
+ <div class="pic" role="img" aria-label="Architect's drawing of the proposed boys school section at the KIAS campus, Shiroor: a grey stone building with tall glass windows and fountains at dusk"><span>Proposed boys school section (architect's drawing)</span></div>
 </section>
 <div class="facts">
  <div><b>Since 2014</b><span>Now in our 13th academic year</span></div>
